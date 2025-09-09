@@ -1,0 +1,7 @@
+# Core dependencies for Bedrock CrewAI Cloud Deployment
+crewai==0.177.0
+flask==3.1.2
+boto3==1.40.25
+botocore==1.40.25
+pydantic==2.11.7
+python-dotenv==1.1.1
